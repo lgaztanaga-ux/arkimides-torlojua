@@ -16,10 +16,7 @@ Ura igotzeko torlojuaren simulagailu animatua, DBH eta Batxilergorako. HTML fitx
 ## Erabili
 Ireki `index.html` nabigatzailean.
 
-## GitHub Pages-en argitaratu
-1. Sortu biltegi (repository) bat eta igo `index.html` eta `README.md` (Add file → Upload files).
-2. Settings → Pages → Source: *Deploy from a branch*; aukeratu `main` eta `/ (root)`, eta sakatu Save.
-3. Minutu batzuen buruan: `https://ERABILTZAILEA.github.io/BILTEGIA/`
+
 
 ## Eredua
 Ihesik eta marruskadurarik gabekoa. Luzera 3 m, kanpo-erradioa 0,3 m, ardatzaren erradioa 0,08 m.
